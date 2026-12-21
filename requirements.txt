@@ -1,0 +1,10 @@
+# Runtime dependencies (also what the Hugging Face Space installs).
+# ZeroGPU supports torch 2.8.0 - 2.13.0, so torch is pinned to 2.13.0
+# (torchvision 0.28.0 is the matching release; pip picks it automatically).
+torch==2.13.0
+torchvision
+ultralytics==8.4.250
+gradio==6.34.0
+lap==0.5.14          # linear assignment used by ByteTrack
+imageio-ffmpeg>=0.5  # bundled ffmpeg for the H.264 re-encode
+spaces               # Hugging Face ZeroGPU decorator (does nothing outside a ZeroGPU Space)

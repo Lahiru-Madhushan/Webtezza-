@@ -1,0 +1,18 @@
+# Footage must never be committed (reference videos are not to be published)
+sample Videos/
+data/
+outputs/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Model weights (downloaded automatically)
+*.pt
+
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
