@@ -1,0 +1,10 @@
+# ByteTrack settings for people counting.
+# Based on ultralytics/cfg/trackers/bytetrack.yaml - only track_buffer changed.
+
+tracker_type: bytetrack
+track_high_thresh: 0.25  # first-stage association threshold
+track_low_thresh: 0.1    # low-score detections can still extend existing tracks (partial occlusion)
+new_track_thresh: 0.25   # minimum score to start a new track
+track_buffer: 50         # frames a lost track is kept (default 30; 50 = ~2 s at 25 fps)
+match_thresh: 0.8        # IoU matching threshold
+fuse_score: True

@@ -1,0 +1,8 @@
+# Extra tools for the notebooks and tests (not needed by the deployed app).
+#   pip install -r requirements.txt -r requirements-dev.txt
+pandas
+matplotlib
+jupyter
+ipykernel
+pytest
+nbstripout           # strips notebook outputs on commit (reference footage must not be published)
